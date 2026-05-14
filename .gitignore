@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Temporary transcript files
+temp/*
+!temp/.gitkeep
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

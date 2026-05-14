@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Playlist Transcript Generator</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>YouTube Playlist Transcript Generator</h1>
+        
+        <form id="playlistForm">
+            <input 
+                type="text" 
+                id="playlistUrl" 
+                name="playlistUrl"
+                placeholder="Enter YouTube playlist URL"
+                required
+                aria-label="YouTube playlist URL">
+            <button type="submit">Generate Transcripts</button>
+        </form>
+        
+        <div id="status" class="hidden" role="status" aria-live="polite"></div>
+        
+        <div id="progress" class="hidden" role="progressbar" aria-live="polite"></div>
+        
+        <button id="downloadBtn" class="hidden">Download Transcript</button>
+    </div>
+    
+    <script src="/app.js"></script>
+</body>
+</html>
